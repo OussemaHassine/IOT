@@ -22,6 +22,5 @@ CLAUDE.md
 # Large reference PDFs used only as writing templates
 /example*.pdf
 
-# Report: publish only the compiled PDF; keep the LaTeX sources/build local
-iot_technical_report_template/*
-!iot_technical_report_template/report.pdf
+# Report: the compiled PDF is copied to the repo root (report.pdf); LaTeX sources/build stay local
+iot_technical_report_template/
