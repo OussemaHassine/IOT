@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Local Environment Variables
+.env
+
+# Python virtual environment
+.report_venv/
+venv/
+.venv/
+
+# Claude Code (local only — not pushed)
+.claude/
+CLAUDE.md
+
+# Large reference PDFs used only as writing templates
+/example*.pdf
+
+# Report: publish only the compiled PDF; keep the LaTeX sources/build local
+iot_technical_report_template/*
+!iot_technical_report_template/report.pdf
